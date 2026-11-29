@@ -1,8 +1,446 @@
 {
- "generated_at": "2026-11-28T15:13:30+00:00",
+ "generated_at": "2026-11-29T15:15:46+00:00",
  "started": "2026-10-09",
- "count": 636,
+ "count": 630,
  "jobs": [
+  {
+   "id": "a4ef8d984855",
+   "company": "Red Hat",
+   "group": "big",
+   "title": "Tech Sales Intern",
+   "location": "Mexico City",
+   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Mexico-City/Tech-Sales-Intern_R-059103",
+   "posted": "2026-11-16",
+   "kind": "internship",
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "elig": "unknown",
+   "elig_why": "description not available",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "other",
+   "country": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "ca19002dcc17",
+   "company": "Red Hat",
+   "group": "big",
+   "title": "Tech Sales Intern",
+   "location": "Bogota",
+   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Bogota/Tech-Sales-Intern_R-059095-1",
+   "posted": "2026-11-16",
+   "kind": "internship",
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "elig": "unknown",
+   "elig_why": "description not available",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "",
+   "country": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "0f2c5ec5b15f",
+   "company": "Red Hat",
+   "group": "big",
+   "title": "NOLA Field Marketing Intern",
+   "location": "Mexico City",
+   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Mexico-City/NOLA-Field-Marketing-Intern_R-059106",
+   "posted": "2026-11-16",
+   "kind": "internship",
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "elig": "unknown",
+   "elig_why": "description not available",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "other",
+   "country": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "aeb9c8fefd9e",
+   "company": "Red Hat",
+   "group": "big",
+   "title": "Deal Architect Intern",
+   "location": "Singapore",
+   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Singapore/Deal-Management-Analyst-Intern_R-059191",
+   "posted": "2026-11-10",
+   "kind": "internship",
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "elig": "unknown",
+   "elig_why": "description not available",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "other",
+   "country": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "15de553964f6",
+   "company": "Red Hat",
+   "group": "big",
+   "title": "Cloud Services Intern",
+   "location": "Bogota",
+   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Bogota/Cloud-Services-Intern_R-059094",
+   "posted": "2026-11-16",
+   "kind": "internship",
+   "tags": [
+    "cloud"
+   ],
+   "via": "workday",
+   "elig": "unknown",
+   "elig_why": "description not available",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "",
+   "country": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "40e4ba403a49",
+   "company": "Red Hat",
+   "group": "big",
+   "title": "Business Analyst Intern",
+   "location": "Buenos Aires",
+   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Buenos-Aires/Business-Analyst-Intern_R-059102",
+   "posted": "2026-11-16",
+   "kind": "internship",
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "elig": "unknown",
+   "elig_why": "description not available",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "",
+   "country": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "3dec13fd090e",
+   "company": "Red Hat",
+   "group": "big",
+   "title": "Brazil Field Marketing Intern",
+   "location": "Sao Paulo",
+   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Sao-Paulo/Brazil-Field-Marketing-Intern_R-059116",
+   "posted": "2026-11-16",
+   "kind": "internship",
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "elig": "unknown",
+   "elig_why": "",
+   "dtags": [],
+   "desc_len": 5961,
+   "region": "other",
+   "country": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "210c116ba657",
+   "company": "Red Hat",
+   "group": "big",
+   "title": "Associate Cloud Consultant - Application Development",
+   "location": "Remote Italy",
+   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Remote-Italy/Associate-Cloud-Consultant---Application-Development_R-059922-2",
+   "posted": "2026-11-23",
+   "kind": "junior",
+   "tags": [
+    "cloud"
+   ],
+   "via": "workday",
+   "elig": "graduates",
+   "elig_why": "junior position",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "remote",
+   "country": "Italy",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "84210dbd461e",
+   "company": "IBM",
+   "group": "big",
+   "title": "Back End Developer Intern - NY POK JS - 2027",
+   "location": "POUGHKEEPSIE, US",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=137106",
+   "posted": null,
+   "kind": "internship",
+   "tags": [
+    "cloud"
+   ],
+   "via": "ibm",
+   "elig": "unknown",
+   "elig_why": "description not available",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "other",
+   "country": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "d3e29c0ee928",
+   "company": "Equinix",
+   "group": "big",
+   "title": "Water Treatment Specialist - Data Center",
+   "location": "LD14 London",
+   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/LD14-London/Water-Treatment-Specialist---Data-Center_JR-163784",
+   "posted": "2026-11-16",
+   "kind": "junior",
+   "tags": [
+    "cloud"
+   ],
+   "via": "workday",
+   "elig": "graduates",
+   "elig_why": "junior position",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "europe",
+   "country": "United Kingdom",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "7d2d3a6696f3",
+   "company": "Equinix",
+   "group": "big",
+   "title": "Sales Engineer - Telco & Media",
+   "location": "Madrid",
+   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Madrid/Sales-Engineer---Telco---Media_JR-164737",
+   "posted": "2026-11-23",
+   "kind": "junior",
+   "tags": [
+    "telco"
+   ],
+   "via": "workday",
+   "elig": "graduates",
+   "elig_why": "junior position",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "europe",
+   "country": "Spain",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "3d91ef38dfe2",
+   "company": "Equinix",
+   "group": "big",
+   "title": "Junior Mechanical Engineer -Maintenance Team - Dutch Speaking",
+   "location": "Amsterdam",
+   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Amsterdam/Junior-Mechanical-Engineer--Maintenance-Team---Dutch-Speaking_JR-165001",
+   "posted": "2026-11-27",
+   "kind": "junior",
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "elig": "graduates",
+   "elig_why": "junior position",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "europe",
+   "country": "Netherlands",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "03ed347f6d95",
+   "company": "Equinix",
+   "group": "big",
+   "title": "Estágio em Cabeamento de Data Center",
+   "location": "Barueri",
+   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Barueri/Estgio-em-Cabeamento-de-Data-Center_JR-164705",
+   "posted": "2026-11-26",
+   "kind": "internship",
+   "tags": [
+    "cloud"
+   ],
+   "via": "workday",
+   "elig": "unknown",
+   "elig_why": "description not available",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "",
+   "country": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "ae137c77a4e1",
+   "company": "Equinix",
+   "group": "big",
+   "title": "Data Center Customer Operations Engineer II",
+   "location": "2 Locations",
+   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Tsuen-Wan/Data-Center-Customer-Operations-Engineer-II_JR-164825",
+   "posted": "2026-11-18",
+   "kind": "junior",
+   "tags": [
+    "cloud"
+   ],
+   "via": "workday",
+   "elig": "graduates",
+   "elig_why": "junior position",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "",
+   "country": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "d1150d0c3a9f",
+   "company": "Equinix",
+   "group": "big",
+   "title": "Critical Facility Engineer",
+   "location": "FIN Hansa",
+   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/FIN-Hansa/Critical-Facility-Engineer_JR-164956",
+   "posted": "2026-11-25",
+   "kind": "junior",
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "elig": "graduates",
+   "elig_why": "junior position",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "",
+   "country": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "98ec6990a382",
+   "company": "Equinix",
+   "group": "big",
+   "title": "Critical Facilities Engineer IV – Electrical Systems Data Center Environment",
+   "location": "Helsinki",
+   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Helsinki/Critical-Facilities-Engineer--IV---Electrical-Systems-Data-Center-Environment_JR-164045",
+   "posted": "2026-11-16",
+   "kind": "junior",
+   "tags": [
+    "cloud",
+    "green"
+   ],
+   "via": "workday",
+   "elig": "graduates",
+   "elig_why": "junior position",
+   "dtags": [],
+   "desc_len": 6929,
+   "region": "europe",
+   "country": "Nordics",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "d11d310e9a46",
+   "company": "Equinix",
+   "group": "big",
+   "title": "Critical Facilities Engineer IV – Electrical",
+   "location": "Helsinki",
+   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Helsinki/Critical-Facilities-Engineer--IV---Electrical_JR-164915",
+   "posted": "2026-11-25",
+   "kind": "junior",
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "elig": "graduates",
+   "elig_why": "junior position",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "europe",
+   "country": "Nordics",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "57b5d1a2287b",
+   "company": "Equinix",
+   "group": "big",
+   "title": "Critical Facilities Engineer (Level IV): Electrical / Mechanical",
+   "location": "Slough",
+   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Slough/Critical-Facilities-Engineer--Level-IV---Electrical---Mechanical_JR-164302",
+   "posted": "2026-10-30",
+   "kind": "junior",
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "elig": "graduates",
+   "elig_why": "junior position",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "",
+   "country": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "9dc59c3290e5",
+   "company": "Equinix",
+   "group": "big",
+   "title": "Critical Facilities Engineer (HVAC/Mechanical)",
+   "location": "Sydney",
+   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Sydney/Critical-Facilities-Engineer--HVAC-Mechanical-_JR-164745",
+   "posted": "2026-11-18",
+   "kind": "junior",
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "elig": "graduates",
+   "elig_why": "junior position",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "other",
+   "country": "",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
   {
    "id": "4ce681c8980f",
    "company": "IBM",
@@ -24,7 +462,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -47,7 +485,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -71,7 +509,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -94,7 +532,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -117,33 +555,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
-   "v": 4
-  },
-  {
-   "id": "d083d92f488a",
-   "company": "EURAXESS",
-   "group": "portal",
-   "title": "PhD position AI-driven RAN management schemes for resilient & sustainable 6G",
-   "location": "",
-   "url": "https://euraxess.ec.europa.eu/jobs/483709",
-   "posted": null,
-   "kind": "phd",
-   "tags": [
-    "telco",
-    "green",
-    "ml",
-    "research"
-   ],
-   "via": "link_scan",
-   "elig": "students",
-   "elig_why": "quested, and the link to your publicly accessible Master Thesis. An academic transcript of B.Sc. and M.Sc. educat",
-   "dtags": [],
-   "desc_len": 5583,
-   "region": "",
-   "country": "",
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -168,7 +580,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -193,7 +605,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -217,7 +629,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -240,7 +652,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -263,7 +675,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -286,7 +698,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -311,7 +723,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -335,7 +747,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -358,7 +770,7 @@
    "region": "europe",
    "country": "Italy",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -384,7 +796,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -408,7 +820,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -431,30 +843,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
-   "v": 4
-  },
-  {
-   "id": "deb4a0b88643",
-   "company": "IBM",
-   "group": "big",
-   "title": "Back End Developer Intern - NY POK JO - 2027",
-   "location": "POUGHKEEPSIE, US",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=137086",
-   "posted": null,
-   "kind": "internship",
-   "tags": [
-    "cloud"
-   ],
-   "via": "ibm",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -477,7 +866,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -500,7 +889,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -523,7 +912,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -546,7 +935,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -569,306 +958,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
-   "v": 4
-  },
-  {
-   "id": "fe6181335d57",
-   "company": "Red Hat",
-   "group": "big",
-   "title": "Tech Sales Intern",
-   "location": "Mexico City",
-   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Mexico-City/Tech-Sales-Intern_R-059103",
-   "posted": "2026-11-16",
-   "kind": "internship",
-   "tags": [
-    "other"
-   ],
-   "via": "workday",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "v": 4
-  },
-  {
-   "id": "39b47d8268af",
-   "company": "Red Hat",
-   "group": "big",
-   "title": "Tech Sales Intern",
-   "location": "Bogota",
-   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Bogota/Tech-Sales-Intern_R-059095-1",
-   "posted": "2026-11-16",
-   "kind": "internship",
-   "tags": [
-    "other"
-   ],
-   "via": "workday",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "",
-   "country": "",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "v": 4
-  },
-  {
-   "id": "175221b1e19e",
-   "company": "Red Hat",
-   "group": "big",
-   "title": "Tech Sales Intern",
-   "location": "Santiago",
-   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Santiago/Tech-Sales-Intern_R-059107",
-   "posted": "2026-11-16",
-   "kind": "internship",
-   "tags": [
-    "other"
-   ],
-   "via": "workday",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "",
-   "country": "",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "v": 4
-  },
-  {
-   "id": "a05ada9de05a",
-   "company": "Red Hat",
-   "group": "big",
-   "title": "NOLA Field Marketing Intern",
-   "location": "Mexico City",
-   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Mexico-City/NOLA-Field-Marketing-Intern_R-059106",
-   "posted": "2026-11-16",
-   "kind": "internship",
-   "tags": [
-    "other"
-   ],
-   "via": "workday",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "v": 4
-  },
-  {
-   "id": "8468251f0c52",
-   "company": "Red Hat",
-   "group": "big",
-   "title": "Deal Management Analyst Intern",
-   "location": "Singapore",
-   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Singapore/Deal-Management-Analyst-Intern_R-059194",
-   "posted": "2026-11-10",
-   "kind": "internship",
-   "tags": [
-    "other"
-   ],
-   "via": "workday",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "v": 4
-  },
-  {
-   "id": "2f1d6a447aef",
-   "company": "Red Hat",
-   "group": "big",
-   "title": "Deal Architect Intern",
-   "location": "Singapore",
-   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Singapore/Deal-Management-Analyst-Intern_R-059191",
-   "posted": "2026-11-10",
-   "kind": "internship",
-   "tags": [
-    "other"
-   ],
-   "via": "workday",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "v": 4
-  },
-  {
-   "id": "2cf54b6cef1b",
-   "company": "Red Hat",
-   "group": "big",
-   "title": "Cloud Services Intern",
-   "location": "Bogota",
-   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Bogota/Cloud-Services-Intern_R-059094",
-   "posted": "2026-11-16",
-   "kind": "internship",
-   "tags": [
-    "cloud"
-   ],
-   "via": "workday",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "",
-   "country": "",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "v": 4
-  },
-  {
-   "id": "0fd081c7fb74",
-   "company": "Red Hat",
-   "group": "big",
-   "title": "Cloud Services Intern",
-   "location": "Santiago",
-   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Santiago/Cloud-Services-Intern_R-059108",
-   "posted": "2026-11-16",
-   "kind": "internship",
-   "tags": [
-    "cloud"
-   ],
-   "via": "workday",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "",
-   "country": "",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "v": 4
-  },
-  {
-   "id": "c44ff4566c7e",
-   "company": "Red Hat",
-   "group": "big",
-   "title": "Cloud Services Intern",
-   "location": "Sao Paulo",
-   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Sao-Paulo/Cloud-Services-Intern_R-059109",
-   "posted": "2026-11-16",
-   "kind": "internship",
-   "tags": [
-    "cloud"
-   ],
-   "via": "workday",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "v": 4
-  },
-  {
-   "id": "91c3189b14e0",
-   "company": "Red Hat",
-   "group": "big",
-   "title": "Business Analyst Intern",
-   "location": "Buenos Aires",
-   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Buenos-Aires/Business-Analyst-Intern_R-059102",
-   "posted": "2026-11-16",
-   "kind": "internship",
-   "tags": [
-    "other"
-   ],
-   "via": "workday",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "",
-   "country": "",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "v": 4
-  },
-  {
-   "id": "c68ccf23940b",
-   "company": "Red Hat",
-   "group": "big",
-   "title": "Brazil Field Marketing Intern",
-   "location": "Sao Paulo",
-   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Sao-Paulo/Brazil-Field-Marketing-Intern_R-059116",
-   "posted": "2026-11-16",
-   "kind": "internship",
-   "tags": [
-    "other"
-   ],
-   "via": "workday",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "v": 4
-  },
-  {
-   "id": "a4a051eddfa1",
-   "company": "Red Hat",
-   "group": "big",
-   "title": "Associate Cloud Consultant - Application Development",
-   "location": "Remote Italy",
-   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Remote-Italy/Associate-Cloud-Consultant---Application-Development_R-059922-2",
-   "posted": "2026-11-23",
-   "kind": "junior",
-   "tags": [
-    "cloud"
-   ],
-   "via": "workday",
-   "elig": "graduates",
-   "elig_why": "junior position",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "remote",
-   "country": "Italy",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "v": 4
-  },
-  {
-   "id": "f8b7337c391b",
-   "company": "Red Hat",
-   "group": "big",
-   "title": "ASEAN Field Marketing Intern",
-   "location": "Singapore",
-   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Singapore/ASEAN-Field-Marketing-Intern_R-059193",
-   "posted": "2026-11-11",
-   "kind": "internship",
-   "tags": [
-    "other"
-   ],
-   "via": "workday",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -894,7 +984,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -918,7 +1008,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -942,7 +1032,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -965,7 +1055,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -990,7 +1080,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1013,7 +1103,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1039,7 +1129,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1062,7 +1152,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1085,7 +1175,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1108,7 +1198,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1131,7 +1221,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1155,7 +1245,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1178,7 +1268,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1201,7 +1291,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1226,7 +1316,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1251,7 +1341,7 @@
    "region": "europe",
    "country": "Italy",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1275,7 +1365,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1298,7 +1388,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1323,7 +1413,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1346,7 +1436,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1369,7 +1459,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1392,7 +1482,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1415,7 +1505,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1438,7 +1528,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1463,7 +1553,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1488,7 +1578,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1512,7 +1602,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1537,7 +1627,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1560,7 +1650,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1584,7 +1674,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1607,7 +1697,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1630,7 +1720,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1655,7 +1745,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1678,7 +1768,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1701,7 +1791,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1724,7 +1814,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1750,7 +1840,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1773,7 +1863,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1798,7 +1888,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1822,7 +1912,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1846,7 +1936,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1869,7 +1959,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1893,7 +1983,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1916,7 +2006,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1941,7 +2031,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1965,7 +2055,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -1989,7 +2079,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2013,7 +2103,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2037,7 +2127,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2060,7 +2150,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2086,7 +2176,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2109,7 +2199,7 @@
    "region": "europe",
    "country": "Belgium",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2132,7 +2222,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2155,7 +2245,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2178,7 +2268,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2201,7 +2291,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2250,7 +2340,7 @@
    "region": "europe",
    "country": "Ireland",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2368,7 +2458,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2391,7 +2481,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2555,7 +2645,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2603,7 +2693,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2629,7 +2719,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2728,7 +2818,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2826,30 +2916,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-28",
-   "v": 4
-  },
-  {
-   "id": "add1f2c23d74",
-   "company": "Equinix",
-   "group": "big",
-   "title": "Interconnection Sales Specialist - Channel",
-   "location": "Amsterdam",
-   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Amsterdam/Channel---Interconnection-Sales-Specialist_JR-164609",
-   "posted": "2026-11-12",
-   "kind": "junior",
-   "tags": [
-    "other"
-   ],
-   "via": "workday",
-   "elig": "graduates",
-   "elig_why": "junior position",
-   "dtags": [],
-   "desc_len": 6956,
-   "region": "europe",
-   "country": "Netherlands",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2872,7 +2939,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2964,7 +3031,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -2988,7 +3055,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3061,7 +3128,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3084,7 +3151,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3107,7 +3174,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3203,7 +3270,7 @@
    "region": "remote",
    "country": "United Kingdom",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3226,7 +3293,7 @@
    "region": "europe",
    "country": "Netherlands",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3320,7 +3387,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3343,7 +3410,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3366,7 +3433,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3414,7 +3481,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3506,7 +3573,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3552,7 +3619,7 @@
    "region": "europe",
    "country": "Portugal",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3575,7 +3642,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3598,7 +3665,7 @@
    "region": "europe",
    "country": "Portugal",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3671,7 +3738,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3694,7 +3761,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3717,14 +3784,14 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
    "id": "9afc81817c95",
    "company": "Equinix",
    "group": "big",
-   "title": "Operations Compliance Analyst",
+   "title": "Security & Compliance Analyst",
    "location": "Helsinki",
    "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Helsinki/Operations-Compliance-Analyst_JR-164496",
    "posted": "2026-11-06",
@@ -3740,30 +3807,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-15",
-   "v": 4
-  },
-  {
-   "id": "7f7b139a38ed",
-   "company": "Equinix",
-   "group": "big",
-   "title": "Legal Counsel, Commercial Transactions",
-   "location": "Warsaw",
-   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Warsaw/Legal-Counsel--Commercial-Transactions_JR-164357",
-   "posted": "2026-11-06",
-   "kind": "junior",
-   "tags": [
-    "other"
-   ],
-   "via": "workday",
-   "elig": "students",
-   "elig_why": "all employees. Core Benefits - Pension: You will be enrolled in the employee capital plan or pension, known as PP",
-   "dtags": [],
-   "desc_len": 9224,
-   "region": "europe",
-   "country": "Central/Eastern Europe",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3904,7 +3948,7 @@
    "region": "europe",
    "country": "Netherlands",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -3927,7 +3971,7 @@
    "region": "europe",
    "country": "Netherlands",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4023,7 +4067,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4046,7 +4090,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4069,7 +4113,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4232,7 +4276,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4255,7 +4299,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4278,7 +4322,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4373,7 +4417,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4396,7 +4440,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4419,7 +4463,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4442,7 +4486,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4465,7 +4509,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4557,30 +4601,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-15",
-   "v": 4
-  },
-  {
-   "id": "33a2eb83deda",
-   "company": "Equinix",
-   "group": "big",
-   "title": "Global Service Desk Agent (Mandarin & English Speaking)",
-   "location": "Manila",
-   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Manila/Global-Service-Desk-Agent--Mandarin---English-Speaking-_JR-164475",
-   "posted": "2026-11-04",
-   "kind": "junior",
-   "tags": [
-    "other"
-   ],
-   "via": "workday",
-   "elig": "graduates",
-   "elig_why": "junior position",
-   "dtags": [],
-   "desc_len": 3352,
-   "region": "",
-   "country": "",
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4672,7 +4693,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4695,7 +4716,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4718,7 +4739,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4741,7 +4762,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4764,7 +4785,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4787,7 +4808,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4810,7 +4831,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4833,7 +4854,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4856,7 +4877,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4879,7 +4900,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4902,7 +4923,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4925,7 +4946,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4948,7 +4969,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4971,7 +4992,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -4994,7 +5015,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5017,7 +5038,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5040,7 +5061,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5063,7 +5084,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5134,7 +5155,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5157,7 +5178,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5249,7 +5270,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5272,7 +5293,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5295,7 +5316,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5318,7 +5339,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5341,7 +5362,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5414,7 +5435,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5483,7 +5504,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5576,7 +5597,7 @@
    "region": "europe",
    "country": "Portugal",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5668,7 +5689,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5691,7 +5712,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5714,7 +5735,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5737,7 +5758,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5875,7 +5896,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5898,7 +5919,7 @@
    "region": "europe",
    "country": "Spain",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5921,7 +5942,7 @@
    "region": "europe",
    "country": "Italy",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5944,7 +5965,7 @@
    "region": "europe",
    "country": "Italy",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5969,7 +5990,7 @@
    "region": "europe",
    "country": "Ireland",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -5994,7 +6015,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6019,7 +6040,7 @@
    "region": "europe",
    "country": "Spain",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6094,7 +6115,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6119,7 +6140,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6193,7 +6214,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6219,7 +6240,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6432,7 +6453,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6455,7 +6476,7 @@
    "region": "europe",
    "country": "Netherlands",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6478,7 +6499,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6501,7 +6522,7 @@
    "region": "europe",
    "country": "Netherlands",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6596,7 +6617,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6621,7 +6642,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6769,7 +6790,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6792,7 +6813,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6884,7 +6905,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6956,7 +6977,7 @@
    "region": "europe",
    "country": "Ireland",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -6981,7 +7002,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7192,7 +7213,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7215,7 +7236,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7263,7 +7284,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7286,7 +7307,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7311,7 +7332,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7336,7 +7357,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7505,29 +7526,6 @@
    "v": 4
   },
   {
-   "id": "6278e87bf823",
-   "company": "Equinix",
-   "group": "big",
-   "title": "Tecnico de Mantenimiento de Infraestructuras Criticas (nivel III)",
-   "location": "Madrid",
-   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Madrid/Tecnico-de-Mantenimiento-de-Infraestructuras-Criticas--nivel-III-_JR-164048",
-   "posted": "2026-10-21",
-   "kind": "junior",
-   "tags": [
-    "other"
-   ],
-   "via": "workday",
-   "elig": "graduates",
-   "elig_why": "junior position",
-   "dtags": [],
-   "desc_len": 7742,
-   "region": "europe",
-   "country": "Spain",
-   "first_seen": "2026-10-22",
-   "last_seen": "2026-11-15",
-   "v": 4
-  },
-  {
    "id": "b12c29fc90f1",
    "company": "Thales",
    "group": "big",
@@ -7596,7 +7594,7 @@
    "region": "europe",
    "country": "Italy",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7670,7 +7668,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7693,7 +7691,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7716,7 +7714,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7739,7 +7737,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7828,29 +7826,6 @@
    "elig_why": "graduates for our HPC Support Engineer Technical Graduate Program and are seeking enthusiastic graduates, who are i",
    "dtags": [],
    "desc_len": 6590,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-10-21",
-   "last_seen": "2026-11-15",
-   "v": 4
-  },
-  {
-   "id": "16c997a6f9cb",
-   "company": "Equinix",
-   "group": "big",
-   "title": "Data Center Customer Operations III",
-   "location": "Singapore",
-   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Singapore/Data-Center-Customer-Operations-III_JR-164185",
-   "posted": "2026-10-21",
-   "kind": "junior",
-   "tags": [
-    "cloud"
-   ],
-   "via": "workday",
-   "elig": "graduates",
-   "elig_why": "junior position",
-   "dtags": [],
-   "desc_len": 4706,
    "region": "other",
    "country": "",
    "first_seen": "2026-10-21",
@@ -7951,7 +7926,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7975,7 +7950,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -7998,7 +7973,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8021,7 +7996,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8044,7 +8019,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8187,7 +8162,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8210,7 +8185,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8233,7 +8208,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8280,7 +8255,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8349,7 +8324,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8372,7 +8347,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8395,7 +8370,7 @@
    "region": "europe",
    "country": "Spain",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8418,7 +8393,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8467,7 +8442,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8494,7 +8469,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8518,7 +8493,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8542,7 +8517,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8568,7 +8543,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8779,29 +8754,6 @@
    "v": 4
   },
   {
-   "id": "d550f0829aba",
-   "company": "Equinix",
-   "group": "big",
-   "title": "Supervisor, Data Center Critical Facilities",
-   "location": "Dallas",
-   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Dallas/Supervisor--Data-Center-Critical-Facilities_JR-163191",
-   "posted": "2026-10-15",
-   "kind": "junior",
-   "tags": [
-    "cloud"
-   ],
-   "via": "workday",
-   "elig": "graduates",
-   "elig_why": "junior position",
-   "dtags": [],
-   "desc_len": 4833,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-10-16",
-   "last_seen": "2026-11-15",
-   "v": 4
-  },
-  {
    "id": "fe9d59e1ea83",
    "company": "Ciena",
    "group": "telco",
@@ -8844,7 +8796,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8891,7 +8843,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -8989,7 +8941,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9014,7 +8966,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9037,7 +8989,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9062,7 +9014,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9085,7 +9037,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9108,7 +9060,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9203,7 +9155,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9368,7 +9320,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9414,7 +9366,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9437,7 +9389,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9460,7 +9412,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9716,7 +9668,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9739,7 +9691,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9762,7 +9714,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9785,7 +9737,7 @@
    "region": "europe",
    "country": "Italy",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9810,7 +9762,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9836,7 +9788,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9861,7 +9813,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9884,7 +9836,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -9908,7 +9860,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10240,7 +10192,7 @@
    "region": "europe",
    "country": "Ireland",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10266,7 +10218,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10290,7 +10242,7 @@
    "region": "europe",
    "country": "Spain",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10315,7 +10267,7 @@
    "region": "europe",
    "country": "Spain",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10339,7 +10291,7 @@
    "region": "europe",
    "country": "Spain",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10364,7 +10316,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10387,7 +10339,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10410,7 +10362,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10434,7 +10386,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10458,7 +10410,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10481,7 +10433,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10504,7 +10456,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10529,7 +10481,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10553,7 +10505,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10576,7 +10528,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10599,7 +10551,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10624,7 +10576,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10647,7 +10599,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10671,7 +10623,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10694,7 +10646,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10717,7 +10669,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10740,7 +10692,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10763,7 +10715,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10786,7 +10738,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10809,7 +10761,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -10832,7 +10784,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12451,7 +12403,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12476,7 +12428,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12499,7 +12451,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12522,7 +12474,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12545,7 +12497,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12571,7 +12523,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12594,7 +12546,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12617,7 +12569,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12640,7 +12592,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12663,7 +12615,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12686,30 +12638,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
-   "v": 4
-  },
-  {
-   "id": "5df0f87d08ee",
-   "company": "Equinix",
-   "group": "big",
-   "title": "Ingénieur(e) expérimenté(e) en maintenance des installations critiques de datacenter",
-   "location": "Pantin",
-   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Pantin/Ingnieur-e--expriment-e--en-maintenance-des-installations-critiques-de-datacenter_JR-162531",
-   "posted": "2026-09-23",
-   "kind": "junior",
-   "tags": [
-    "cloud"
-   ],
-   "via": "workday",
-   "elig": "students",
-   "elig_why": "if où nous encourageons activement l’évolution, l'apprentissage et le développement de soi. Equinix est un employ",
-   "dtags": [],
-   "desc_len": 9496,
-   "region": "",
-   "country": "",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12732,53 +12661,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
-   "v": 4
-  },
-  {
-   "id": "7f4e55fe37ca",
-   "company": "Equinix",
-   "group": "big",
-   "title": "Data Center Logistics Specialist (m/w/d)",
-   "location": "Frankfurt",
-   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Frankfurt/Data-Center-Logistics-Specialist-III_JR-162491",
-   "posted": "2026-09-09",
-   "kind": "junior",
-   "tags": [
-    "cloud"
-   ],
-   "via": "workday",
-   "elig": "graduates",
-   "elig_why": "junior position",
-   "dtags": [],
-   "desc_len": 5393,
-   "region": "europe",
-   "country": "Germany",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
-   "v": 4
-  },
-  {
-   "id": "f527ac6528dd",
-   "company": "Equinix",
-   "group": "big",
-   "title": "Data Center Customer Operations III",
-   "location": "Mumbai",
-   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Mumbai/Data-Center-Customer-Operations-III_JR-162885",
-   "posted": "2026-09-09",
-   "kind": "junior",
-   "tags": [
-    "cloud"
-   ],
-   "via": "workday",
-   "elig": "graduates",
-   "elig_why": "junior position",
-   "dtags": [],
-   "desc_len": 4850,
-   "region": "",
-   "country": "",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12801,30 +12684,7 @@
    "region": "europe",
    "country": "Italy",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
-   "v": 4
-  },
-  {
-   "id": "404fe030e3d1",
-   "company": "Equinix",
-   "group": "big",
-   "title": "Data Center Critical Facilities IV",
-   "location": "El Segundo",
-   "url": "https://equinix.wd1.myworkdayjobs.com/en-US/External/job/El-Segundo/Data-Center-Critical-Facilities-IV_JR-160701",
-   "posted": "2026-09-09",
-   "kind": "junior",
-   "tags": [
-    "cloud"
-   ],
-   "via": "workday",
-   "elig": "graduates",
-   "elig_why": "junior position",
-   "dtags": [],
-   "desc_len": 8976,
-   "region": "",
-   "country": "",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12847,7 +12707,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12870,7 +12730,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12893,7 +12753,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12916,7 +12776,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12939,7 +12799,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12962,7 +12822,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -12985,7 +12845,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13008,7 +12868,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13031,7 +12891,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13054,32 +12914,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
-   "v": 4
-  },
-  {
-   "id": "97ef482d0679",
-   "company": "Datadog",
-   "group": "cloud",
-   "title": "Software Engineering Intern",
-   "location": "Madrid, Spain",
-   "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
-   "posted": "2026-09-29",
-   "kind": "internship",
-   "tags": [
-    "other"
-   ],
-   "via": "greenhouse",
-   "elig": "unknown",
-   "elig_why": "",
-   "dtags": [
-    "cloud"
-   ],
-   "desc_len": 5259,
-   "region": "europe",
-   "country": "Spain",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13104,7 +12939,32 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
+   "v": 4
+  },
+  {
+   "id": "97ef482d0679",
+   "company": "Datadog",
+   "group": "cloud",
+   "title": "Software Engineering Intern",
+   "location": "Madrid, Spain",
+   "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+   "posted": "2026-09-29",
+   "kind": "internship",
+   "tags": [
+    "other"
+   ],
+   "via": "greenhouse",
+   "elig": "unknown",
+   "elig_why": "",
+   "dtags": [
+    "cloud"
+   ],
+   "desc_len": 5259,
+   "region": "europe",
+   "country": "Spain",
+   "first_seen": "2026-10-09",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13129,7 +12989,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13152,7 +13012,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13175,7 +13035,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13202,7 +13062,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13225,7 +13085,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13248,7 +13108,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13271,7 +13131,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13294,7 +13154,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13317,7 +13177,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13340,7 +13200,7 @@
    "region": "europe",
    "country": "Netherlands",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13363,7 +13223,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13386,7 +13246,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13409,7 +13269,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13432,7 +13292,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13455,7 +13315,7 @@
    "region": "europe",
    "country": "Netherlands",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13478,7 +13338,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13501,7 +13361,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -13524,7 +13384,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14195,7 +14055,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14220,7 +14080,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14243,7 +14103,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14266,7 +14126,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14289,7 +14149,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14312,7 +14172,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14335,7 +14195,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14358,7 +14218,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14381,7 +14241,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14404,7 +14264,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14427,7 +14287,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14450,7 +14310,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14473,7 +14333,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14496,7 +14356,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14521,7 +14381,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14546,7 +14406,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14569,7 +14429,7 @@
    "region": "europe",
    "country": "Netherlands",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14592,7 +14452,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14615,7 +14475,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14639,7 +14499,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14662,7 +14522,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14687,7 +14547,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14710,7 +14570,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14733,7 +14593,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14756,7 +14616,7 @@
    "region": "europe",
    "country": "Portugal",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14779,7 +14639,7 @@
    "region": "europe",
    "country": "Portugal",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14802,7 +14662,7 @@
    "region": "europe",
    "country": "Portugal",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14825,7 +14685,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14848,7 +14708,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14871,7 +14731,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14894,7 +14754,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14918,7 +14778,7 @@
    "region": "europe",
    "country": "Ireland",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14942,7 +14802,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   },
   {
@@ -14965,7 +14825,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "v": 4
   }
  ]
