@@ -1,8 +1,536 @@
 {
- "generated_at": "2026-11-29T15:15:46+00:00",
+ "generated_at": "2026-11-30T18:40:43+00:00",
  "started": "2026-10-09",
- "count": 630,
+ "count": 641,
  "jobs": [
+  {
+   "id": "a139dcacba57",
+   "company": "jobs.ac.uk",
+   "group": "portal",
+   "title": "Research Fellow A / B in Advanced Signal Processing for Future Communications Systems",
+   "location": "United Kingdom",
+   "url": "https://www.jobs.ac.uk/job/DTQ949/research-fellow-a-b-in-advanced-signal-processing-for-future-communications-systems",
+   "posted": null,
+   "kind": "research",
+   "tags": [
+    "telco",
+    "research"
+   ],
+   "via": "link_scan",
+   "elig": "graduates",
+   "elig_why": "research position",
+   "dtags": [],
+   "desc_len": 8242,
+   "region": "europe",
+   "country": "United Kingdom",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "29817ce12819",
+   "company": "jobs.ac.uk",
+   "group": "portal",
+   "title": "PhD Studentship: Towards Near Real-time Quantification of Fossil Fuel Emissions",
+   "location": "United Kingdom",
+   "url": "https://www.jobs.ac.uk/job/DTJ376/phd-studentship-towards-near-real-time-quantification-of-fossil-fuel-emissions",
+   "posted": null,
+   "kind": "phd",
+   "tags": [
+    "green",
+    "research"
+   ],
+   "via": "link_scan",
+   "elig": "graduates",
+   "elig_why": "phd position",
+   "dtags": [],
+   "desc_len": 9091,
+   "region": "europe",
+   "country": "United Kingdom",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "c17519adfec8",
+   "company": "jobs.ac.uk",
+   "group": "portal",
+   "title": "PhD Studentship: The Oxford Interdisciplinary Life and Environmental Science Training Programme (ILESLA)",
+   "location": "United Kingdom",
+   "url": "https://www.jobs.ac.uk/job/DTJ265/phd-studentship-the-oxford-interdisciplinary-life-and-environmental-science-training-programme-ilesla",
+   "posted": null,
+   "kind": "phd",
+   "tags": [
+    "green",
+    "research"
+   ],
+   "via": "link_scan",
+   "elig": "graduates",
+   "elig_why": "phd position",
+   "dtags": [],
+   "desc_len": 8639,
+   "region": "europe",
+   "country": "United Kingdom",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "2481f4f7f7e0",
+   "company": "jobs.ac.uk",
+   "group": "portal",
+   "title": "PhD Studentship: The Dynamical Impact of Aircraft on Clouds and Climate",
+   "location": "United Kingdom",
+   "url": "https://www.jobs.ac.uk/job/DTO125/phd-studentship-the-dynamical-impact-of-aircraft-on-clouds-and-climate",
+   "posted": null,
+   "kind": "phd",
+   "tags": [
+    "cloud",
+    "green",
+    "research"
+   ],
+   "via": "link_scan",
+   "elig": "graduates",
+   "elig_why": "phd position",
+   "dtags": [],
+   "desc_len": 8585,
+   "region": "europe",
+   "country": "United Kingdom",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "de130215a3c1",
+   "company": "jobs.ac.uk",
+   "group": "portal",
+   "title": "PhD Studentship: Smart Optical Design: AI Tools for the Next Generation of Cinematic Camera Lenses",
+   "location": "United Kingdom",
+   "url": "https://www.jobs.ac.uk/job/DTG720/phd-studentship-smart-optical-design-ai-tools-for-the-next-generation-of-cinematic-camera-lenses",
+   "posted": null,
+   "kind": "phd",
+   "tags": [
+    "telco",
+    "ml",
+    "research"
+   ],
+   "via": "link_scan",
+   "elig": "graduates",
+   "elig_why": "phd position",
+   "dtags": [],
+   "desc_len": 7987,
+   "region": "europe",
+   "country": "United Kingdom",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "75b6b223acfe",
+   "company": "jobs.ac.uk",
+   "group": "portal",
+   "title": "PhD Studentship: Responsible innovation in metamaterials for circular economy and sustainability: building the evidence base for inclusive and sustainable applications",
+   "location": "United Kingdom",
+   "url": "https://www.jobs.ac.uk/job/DTK929/phd-studentship-responsible-innovation-in-metamaterials-for-circular-economy-and-sustainability-building-the-evidence-base-for-inclusive-and-sustainable-applications",
+   "posted": null,
+   "kind": "phd",
+   "tags": [
+    "green",
+    "research"
+   ],
+   "via": "link_scan",
+   "elig": "graduates",
+   "elig_why": "phd position",
+   "dtags": [],
+   "desc_len": 9546,
+   "region": "europe",
+   "country": "United Kingdom",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "d0345ff544d6",
+   "company": "jobs.ac.uk",
+   "group": "portal",
+   "title": "PhD Studentship: Distributed Machine Learning over Mobile Networks",
+   "location": "United Kingdom",
+   "url": "https://www.jobs.ac.uk/job/DTL941/phd-studentship-distributed-machine-learning-over-mobile-networks",
+   "posted": null,
+   "kind": "phd",
+   "tags": [
+    "telco",
+    "ml",
+    "research"
+   ],
+   "via": "link_scan",
+   "elig": "graduates",
+   "elig_why": "phd position",
+   "dtags": [],
+   "desc_len": 8114,
+   "region": "europe",
+   "country": "United Kingdom",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "5ea65fd92168",
+   "company": "jobs.ac.uk",
+   "group": "portal",
+   "title": "PhD Studentship: Digital twinning for post-mining environmental transitions",
+   "location": "United Kingdom",
+   "url": "https://www.jobs.ac.uk/job/DTL076/phd-studentship-digital-twinning-for-post-mining-environmental-transitions",
+   "posted": null,
+   "kind": "phd",
+   "tags": [
+    "green",
+    "research"
+   ],
+   "via": "link_scan",
+   "elig": "graduates",
+   "elig_why": "phd position",
+   "dtags": [],
+   "desc_len": 8831,
+   "region": "europe",
+   "country": "United Kingdom",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "857ba584d826",
+   "company": "jobs.ac.uk",
+   "group": "portal",
+   "title": "PhD Studentship in Tribology of Tyre & Road Emissions",
+   "location": "United Kingdom",
+   "url": "https://www.jobs.ac.uk/job/DSY836/phd-studentship-in-tribology-of-tyre-and-road-emissions",
+   "posted": null,
+   "kind": "phd",
+   "tags": [
+    "green",
+    "research"
+   ],
+   "via": "link_scan",
+   "elig": "graduates",
+   "elig_why": "phd position",
+   "dtags": [],
+   "desc_len": 8327,
+   "region": "europe",
+   "country": "United Kingdom",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "5cca5885b19b",
+   "company": "jobs.ac.uk",
+   "group": "portal",
+   "title": "PhD Studentship Supported by Green Future Fellowship Project: Terahertz Magnetic Recording for Green Data Storage Technology",
+   "location": "United Kingdom",
+   "url": "https://www.jobs.ac.uk/job/DTS208/phd-studentship-supported-by-green-future-fellowship-project-terahertz-magnetic-recording-for-green-data-storage-technology",
+   "posted": null,
+   "kind": "phd",
+   "tags": [
+    "cloud",
+    "green",
+    "research"
+   ],
+   "via": "link_scan",
+   "elig": "graduates",
+   "elig_why": "phd position",
+   "dtags": [],
+   "desc_len": 8559,
+   "region": "europe",
+   "country": "United Kingdom",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "266f15fcb9e9",
+   "company": "jobs.ac.uk",
+   "group": "portal",
+   "title": "PhD Studentship - Optimising Sustainable Bioplastic Supply Chains: Modelling Nanocellulose Production in the UK",
+   "location": "United Kingdom",
+   "url": "https://www.jobs.ac.uk/job/DTD939/phd-studentship-optimising-sustainable-bioplastic-supply-chains-modelling-nanocellulose-production-in-the-uk",
+   "posted": null,
+   "kind": "phd",
+   "tags": [
+    "green",
+    "research"
+   ],
+   "via": "link_scan",
+   "elig": "graduates",
+   "elig_why": "phd position",
+   "dtags": [],
+   "desc_len": 8071,
+   "region": "europe",
+   "country": "United Kingdom",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "0cb3ff5078e0",
+   "company": "Scaleway",
+   "group": "cloud",
+   "title": "Scaleway x Mines Paris (MSIT)",
+   "location": "Paris",
+   "url": "https://jobs.lever.co/scaleway/28f9f071-88f0-434e-bbc1-513f1350935a",
+   "posted": "2026-11-30",
+   "kind": "internship",
+   "tags": [
+    "other"
+   ],
+   "via": "ats_any",
+   "elig": "unknown",
+   "elig_why": "",
+   "dtags": [
+    "cloud"
+   ],
+   "desc_len": 5136,
+   "region": "europe",
+   "country": "France",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "db4a06f6e98d",
+   "company": "Nokia",
+   "group": "telco",
+   "title": "Jr. Embedded Software Developer - Timing and Synchronization",
+   "location": "Canada",
+   "url": "https://jobs.nokia.com/en/sites/CX_1/job/41936",
+   "posted": "2026-11-30",
+   "kind": "junior",
+   "tags": [
+    "cloud",
+    "telco"
+   ],
+   "via": "oracle_hcm",
+   "elig": "graduates",
+   "elig_why": "junior position",
+   "dtags": [],
+   "desc_len": 2420,
+   "region": "other",
+   "country": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "18ae2f045a2d",
+   "company": "Inria",
+   "group": "research",
+   "title": "Post-Doctorant F/H Cryptanalyse quantique de réseaux euclidiens",
+   "location": "France",
+   "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10773",
+   "posted": null,
+   "kind": "phd",
+   "tags": [
+    "telco",
+    "research"
+   ],
+   "via": "link_scan",
+   "elig": "graduates",
+   "elig_why": "ost-Doctoral Research Visit Level of experience : Recently graduated Context Contexte : Dans le cadre du PEPR PQ-TLS",
+   "dtags": [],
+   "desc_len": 5795,
+   "region": "europe",
+   "country": "France",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "a886627c7adc",
+   "company": "IBM Research",
+   "group": "big",
+   "title": "Research Internship AI Native Hardware & Software Co-design Find out more",
+   "location": "",
+   "url": "https://www.zurich.ibm.com/careers/2026_037.html",
+   "posted": null,
+   "kind": "internship",
+   "tags": [
+    "ml",
+    "research"
+   ],
+   "via": "page_scan",
+   "elig": "unknown",
+   "elig_why": "",
+   "dtags": [],
+   "desc_len": 3430,
+   "region": "",
+   "country": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "e98ccb8b802b",
+   "company": "IBM Research",
+   "group": "big",
+   "title": "Master's Thesis Emerging AI Model Architectures Find out more",
+   "location": "",
+   "url": "https://www.zurich.ibm.com/careers/2026_038.html",
+   "posted": null,
+   "kind": "internship",
+   "tags": [
+    "ml",
+    "research"
+   ],
+   "via": "page_scan",
+   "elig": "students",
+   "elig_why": "Master's Thesis Emerging AI Model Architectures Find out more Mas",
+   "dtags": [],
+   "desc_len": 2902,
+   "region": "",
+   "country": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "b4efdecd7931",
+   "company": "IBM",
+   "group": "big",
+   "title": "Administrateur Infrastructure TI",
+   "location": "BROMONT, CA",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=141115",
+   "posted": null,
+   "kind": "junior",
+   "tags": [
+    "cloud"
+   ],
+   "via": "ibm",
+   "elig": "graduates",
+   "elig_why": "junior position",
+   "dtags": [],
+   "desc_len": 0,
+   "region": "other",
+   "country": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "4371e7ab0ef3",
+   "company": "Google",
+   "group": "big",
+   "title": "AI Threat Defense Engineer I, Google Cloud Consulting, Professional Services",
+   "location": "Austin, TX, USA",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/111590144095462086-ai-threat-defense-engineer-i-google-cloud-consulting-professional-services",
+   "posted": null,
+   "kind": "junior",
+   "tags": [
+    "cloud",
+    "ml"
+   ],
+   "via": "google",
+   "elig": "graduates",
+   "elig_why": "junior position",
+   "dtags": [],
+   "desc_len": 7264,
+   "region": "other",
+   "country": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "8295ef69915c",
+   "company": "Datadog",
+   "group": "cloud",
+   "title": "Research Science Intern (PhD)",
+   "location": "New York, New York, USA",
+   "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
+   "posted": "2026-11-30",
+   "kind": "internship",
+   "tags": [
+    "research"
+   ],
+   "via": "greenhouse",
+   "elig": "unknown",
+   "elig_why": "",
+   "dtags": [],
+   "desc_len": 5013,
+   "region": "other",
+   "country": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "446c4c31e98f",
+   "company": "Bosch",
+   "group": "big",
+   "title": "Praktikum im Bereich Arbeits- und Umweltschutz / Environment, Health and Safety (EHS)",
+   "location": "Immenstadt im Allgäu, de",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164349072",
+   "posted": "2026-11-30",
+   "kind": "internship",
+   "tags": [
+    "green"
+   ],
+   "via": "smartrecruiters",
+   "elig": "students",
+   "elig_why": "6 Monate Voraussetzung für das Praktikum ist die Immatrikulation an einer Hochschule. Bitte füge deiner Bewer",
+   "dtags": [],
+   "desc_len": 2209,
+   "region": "europe",
+   "country": "Germany",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "be9ccd167df7",
+   "company": "Amazon / AWS",
+   "group": "big",
+   "title": "【2029 Graduates／Non-Tech】 Business Developer Intern, AWS Data Center",
+   "location": "Tokyo, JPN",
+   "url": "https://www.amazon.jobs/en/jobs/10616206/2029-graduates-non-tech-business-developer-intern-aws-data-center",
+   "posted": "2026-11-30",
+   "kind": "internship",
+   "tags": [
+    "cloud"
+   ],
+   "via": "amazon",
+   "elig": "students",
+   "elig_why": "Amazon works, including the Leadership Principles Currently enrolled in a bachelor's or master's program and expected",
+   "dtags": [],
+   "desc_len": 5921,
+   "region": "other",
+   "country": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "e48cbb1f317e",
+   "company": "Amazon / AWS",
+   "group": "big",
+   "title": "Graduate Solutions Architect (French speaker)",
+   "location": "Courbevoie, Ile-de-France, FRA",
+   "url": "https://www.amazon.jobs/en/jobs/10616349/graduate-solutions-architect-french-speaker",
+   "posted": "2026-11-30",
+   "kind": "graduate",
+   "tags": [
+    "cloud"
+   ],
+   "via": "amazon",
+   "elig": "graduates",
+   "elig_why": "graduate position",
+   "dtags": [],
+   "desc_len": 5447,
+   "region": "europe",
+   "country": "France",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
   {
    "id": "a4ef8d984855",
    "company": "Red Hat",
@@ -207,7 +735,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -462,7 +990,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -485,7 +1013,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -509,7 +1037,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -532,7 +1060,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -555,7 +1083,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -580,7 +1108,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -605,77 +1133,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29",
-   "v": 4
-  },
-  {
-   "id": "08307356cb34",
-   "company": "Nokia",
-   "group": "telco",
-   "title": "Optical Test Coop/Intern",
-   "location": "Canada",
-   "url": "https://jobs.nokia.com/en/sites/CX_1/job/40113",
-   "posted": "2026-11-27",
-   "kind": "internship",
-   "tags": [
-    "telco",
-    "ml"
-   ],
-   "via": "oracle_hcm",
-   "elig": "unknown",
-   "elig_why": "",
-   "dtags": [],
-   "desc_len": 2380,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-11-29",
-   "v": 4
-  },
-  {
-   "id": "1c62fb82a2f3",
-   "company": "Fraunhofer",
-   "group": "research",
-   "title": "Wissenschaftliche*r Mitarbeiter*in Lasersystemtechnik für die nachhaltige Produktion",
-   "location": "Germany",
-   "url": "https://jobs.fraunhofer.de/job/Aachen-Wissenschaftlicher-Mitarbeiterin-Lasersystemtechnik-f%C3%BCr-die-nachhaltige-Produktion-52074/1409704333/",
-   "posted": null,
-   "kind": "research",
-   "tags": [
-    "green"
-   ],
-   "via": "link_scan",
-   "elig": "graduates",
-   "elig_why": "Karriereprogramm »Fraunhofer TALENTA« bieten wir Berufseinsteigerinnen und Young Professionals zusätzliche Qualifiz",
-   "dtags": [],
-   "desc_len": 10325,
-   "region": "europe",
-   "country": "Germany",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-11-29",
-   "v": 4
-  },
-  {
-   "id": "15f1f8a7da0f",
-   "company": "Bosch",
-   "group": "big",
-   "title": "Praktikum im Bereich Arbeits- und Umweltschutz / Environment, Health and Safety (EHS)",
-   "location": "Immenstadt im Allgäu, de",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164046079",
-   "posted": "2026-11-27",
-   "kind": "internship",
-   "tags": [
-    "green"
-   ],
-   "via": "smartrecruiters",
-   "elig": "students",
-   "elig_why": "6 Monate Voraussetzung für das Praktikum ist die Immatrikulation an einer Hochschule. Bitte füge deiner Bewer",
-   "dtags": [],
-   "desc_len": 2196,
-   "region": "europe",
-   "country": "Germany",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -698,7 +1156,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -723,7 +1181,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -747,7 +1205,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -770,7 +1228,7 @@
    "region": "europe",
    "country": "Italy",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -796,31 +1254,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-29",
-   "v": 4
-  },
-  {
-   "id": "d78669f2cd0c",
-   "company": "IBM",
-   "group": "big",
-   "title": "Site Reliability Engineer Intern - OneIT - Poughkeepsie, NY",
-   "location": "POUGHKEEPSIE, US",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=132880",
-   "posted": null,
-   "kind": "internship",
-   "tags": [
-    "devops",
-    "cloud"
-   ],
-   "via": "ibm",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -843,7 +1277,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -866,7 +1300,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -889,30 +1323,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-29",
-   "v": 4
-  },
-  {
-   "id": "b236a9a86398",
-   "company": "Bosch",
-   "group": "big",
-   "title": "Working Student for Azure Databricks Solutions Support (f/m/div.)",
-   "location": "Elchingen, de",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163872394",
-   "posted": "2026-11-26",
-   "kind": "internship",
-   "tags": [
-    "cloud"
-   ],
-   "via": "smartrecruiters",
-   "elig": "students",
-   "elig_why": "Working Student for Azure Databricks Solutions Support (f/m/div.)",
-   "dtags": [],
-   "desc_len": 3859,
-   "region": "europe",
-   "country": "Germany",
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -935,7 +1346,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -958,7 +1369,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -984,7 +1395,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1008,7 +1419,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1032,7 +1443,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1055,7 +1466,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1080,7 +1491,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1103,7 +1514,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1129,7 +1540,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1152,7 +1563,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1175,7 +1586,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1198,7 +1609,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1221,31 +1632,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-29",
-   "v": 4
-  },
-  {
-   "id": "5fd4acdbaa24",
-   "company": "IBM",
-   "group": "big",
-   "title": "Site Reliability Engineer Intern - OneIT - Rochester, MN",
-   "location": "ROCHESTER, US",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=132822",
-   "posted": null,
-   "kind": "internship",
-   "tags": [
-    "devops",
-    "cloud"
-   ],
-   "via": "ibm",
-   "elig": "unknown",
-   "elig_why": "description not available",
-   "dtags": [],
-   "desc_len": 0,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1268,7 +1655,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1291,7 +1678,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1316,7 +1703,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1341,7 +1728,7 @@
    "region": "europe",
    "country": "Italy",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1365,7 +1752,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1388,7 +1775,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1413,7 +1800,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1436,7 +1823,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1459,7 +1846,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1482,7 +1869,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1505,7 +1892,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1528,7 +1915,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1553,7 +1940,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1578,7 +1965,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1602,7 +1989,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1627,30 +2014,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-29",
-   "v": 4
-  },
-  {
-   "id": "1a5db89284e9",
-   "company": "Google",
-   "group": "big",
-   "title": "Junior RTL Design Engineer, Google Cloud",
-   "location": "Tel Aviv, Israel",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/140723940472300230-junior-rtl-design-engineer-google-cloud",
-   "posted": null,
-   "kind": "junior",
-   "tags": [
-    "cloud"
-   ],
-   "via": "google",
-   "elig": "graduates",
-   "elig_why": "junior position",
-   "dtags": [],
-   "desc_len": 5869,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1674,30 +2038,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-29",
-   "v": 4
-  },
-  {
-   "id": "d80246d175ed",
-   "company": "CERN (IT / computing)",
-   "group": "programme",
-   "title": "Junior Electrical Designer – Low Voltage Distribution (EN-EL-DDO-2026-218-GRAE)",
-   "location": "Geneva, ch",
-   "url": "https://jobs.smartrecruiters.com/CERN/744000162668979",
-   "posted": "2026-11-20",
-   "kind": "junior",
-   "tags": [
-    "other"
-   ],
-   "via": "smartrecruiters",
-   "elig": "graduates",
-   "elig_why": "junior position",
-   "dtags": [],
-   "desc_len": 5090,
-   "region": "europe",
-   "country": "Switzerland",
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1720,7 +2061,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1745,7 +2086,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1768,7 +2109,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1791,7 +2132,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1814,7 +2155,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1840,7 +2181,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1863,7 +2204,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1888,7 +2229,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1912,7 +2253,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1936,7 +2277,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1959,7 +2300,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -1983,7 +2324,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2006,7 +2347,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2031,7 +2372,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2055,7 +2396,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2079,7 +2420,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2103,7 +2444,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2127,7 +2468,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2150,7 +2491,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2176,7 +2517,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2199,7 +2540,7 @@
    "region": "europe",
    "country": "Belgium",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2222,7 +2563,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2245,7 +2586,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2268,7 +2609,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2291,7 +2632,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2458,7 +2799,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2481,7 +2822,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2693,7 +3034,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2719,7 +3060,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2818,7 +3159,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -2916,7 +3257,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3031,7 +3372,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3055,7 +3396,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3128,7 +3469,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3151,7 +3492,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3174,7 +3515,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3270,7 +3611,7 @@
    "region": "remote",
    "country": "United Kingdom",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3387,7 +3728,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3410,7 +3751,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3433,7 +3774,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3481,7 +3822,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3619,7 +3960,7 @@
    "region": "europe",
    "country": "Portugal",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3642,7 +3983,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3665,7 +4006,7 @@
    "region": "europe",
    "country": "Portugal",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -3738,7 +4079,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4067,7 +4408,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4090,7 +4431,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4113,7 +4454,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4276,7 +4617,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4299,7 +4640,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4322,7 +4663,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4417,7 +4758,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4440,7 +4781,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4463,7 +4804,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4486,7 +4827,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4509,7 +4850,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4693,7 +5034,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4716,7 +5057,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4739,7 +5080,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4762,7 +5103,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4785,7 +5126,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4808,7 +5149,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4831,7 +5172,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4854,7 +5195,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4877,7 +5218,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4900,7 +5241,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4923,7 +5264,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4946,7 +5287,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4969,7 +5310,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -4992,7 +5333,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5015,7 +5356,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5038,30 +5379,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
-   "v": 4
-  },
-  {
-   "id": "cc8b008c7ad1",
-   "company": "Bosch",
-   "group": "big",
-   "title": "Undergraduate Placement Year 2027 – Production Engineer",
-   "location": "Chesterfield, gb",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159615519",
-   "posted": "2026-11-04",
-   "kind": "internship",
-   "tags": [
-    "devops"
-   ],
-   "via": "smartrecruiters",
-   "elig": "unknown",
-   "elig_why": "",
-   "dtags": [],
-   "desc_len": 4429,
-   "region": "europe",
-   "country": "United Kingdom",
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5084,7 +5402,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5155,7 +5473,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5178,7 +5496,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5270,7 +5588,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5293,7 +5611,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5316,7 +5634,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5339,7 +5657,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5362,7 +5680,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5504,7 +5822,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5597,7 +5915,7 @@
    "region": "europe",
    "country": "Portugal",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5712,7 +6030,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5735,7 +6053,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5758,7 +6076,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5896,7 +6214,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5919,7 +6237,7 @@
    "region": "europe",
    "country": "Spain",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5942,7 +6260,7 @@
    "region": "europe",
    "country": "Italy",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5965,7 +6283,7 @@
    "region": "europe",
    "country": "Italy",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -5990,7 +6308,7 @@
    "region": "europe",
    "country": "Ireland",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -6015,7 +6333,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -6040,7 +6358,7 @@
    "region": "europe",
    "country": "Spain",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -6115,7 +6433,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -6140,7 +6458,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -6214,7 +6532,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -6240,7 +6558,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -6453,7 +6771,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -6498,29 +6816,6 @@
    "desc_len": 5191,
    "region": "",
    "country": "",
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-11-29",
-   "v": 4
-  },
-  {
-   "id": "518ce78d30cd",
-   "company": "Elastic",
-   "group": "cloud",
-   "title": "Junior Public Sector Account Executive",
-   "location": "The Netherlands",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8313394&gh_jid=8313394",
-   "posted": "2026-10-28",
-   "kind": "junior",
-   "tags": [
-    "other"
-   ],
-   "via": "greenhouse",
-   "elig": "graduates",
-   "elig_why": "junior position",
-   "dtags": [],
-   "desc_len": 6305,
-   "region": "europe",
-   "country": "Netherlands",
    "first_seen": "2026-10-28",
    "last_seen": "2026-11-29",
    "v": 4
@@ -6617,7 +6912,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -6642,7 +6937,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -6790,7 +7085,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -6813,7 +7108,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -6905,7 +7200,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -6977,7 +7272,7 @@
    "region": "europe",
    "country": "Ireland",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7002,7 +7297,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7236,7 +7531,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7284,7 +7579,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7307,7 +7602,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7332,7 +7627,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7357,7 +7652,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7594,7 +7889,7 @@
    "region": "europe",
    "country": "Italy",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7668,7 +7963,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7691,7 +7986,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7714,7 +8009,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7737,7 +8032,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7926,7 +8221,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7950,7 +8245,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7973,7 +8268,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -7996,7 +8291,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8019,7 +8314,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8162,7 +8457,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8185,7 +8480,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8208,7 +8503,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8255,7 +8550,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8324,7 +8619,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8347,7 +8642,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8370,7 +8665,7 @@
    "region": "europe",
    "country": "Spain",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8393,7 +8688,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8442,7 +8737,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8469,7 +8764,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8493,7 +8788,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8517,7 +8812,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8543,7 +8838,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8796,7 +9091,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8843,7 +9138,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8941,7 +9236,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8966,7 +9261,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -8989,7 +9284,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9014,7 +9309,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9037,7 +9332,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9060,7 +9355,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9155,7 +9450,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9320,7 +9615,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9389,7 +9684,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9412,7 +9707,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9668,7 +9963,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9691,7 +9986,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9714,7 +10009,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9737,7 +10032,7 @@
    "region": "europe",
    "country": "Italy",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9762,7 +10057,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9788,7 +10083,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9813,7 +10108,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9836,7 +10131,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -9860,7 +10155,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10192,33 +10487,7 @@
    "region": "europe",
    "country": "Ireland",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
-   "v": 4
-  },
-  {
-   "id": "53e4fe4c6d32",
-   "company": "Inria",
-   "group": "research",
-   "title": "Research Engineer in 5G Broadcast Experimental Platforms and Validation.",
-   "location": "France",
-   "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10294",
-   "posted": null,
-   "kind": "research",
-   "tags": [
-    "telco",
-    "research"
-   ],
-   "via": "link_scan",
-   "elig": "graduates",
-   "elig_why": "research position",
-   "dtags": [
-    "cloud"
-   ],
-   "desc_len": 10815,
-   "region": "europe",
-   "country": "France",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10242,7 +10511,7 @@
    "region": "europe",
    "country": "Spain",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10267,7 +10536,7 @@
    "region": "europe",
    "country": "Spain",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10291,7 +10560,7 @@
    "region": "europe",
    "country": "Spain",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10316,7 +10585,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10339,7 +10608,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10362,7 +10631,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10386,7 +10655,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10410,7 +10679,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10433,7 +10702,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10456,7 +10725,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10481,7 +10750,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10505,7 +10774,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10528,7 +10797,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10551,7 +10820,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10576,7 +10845,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10599,7 +10868,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10623,7 +10892,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10646,7 +10915,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10669,7 +10938,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10692,7 +10961,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10715,7 +10984,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10738,7 +11007,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10761,7 +11030,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -10784,7 +11053,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -12403,7 +12672,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -12428,7 +12697,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -12753,7 +13022,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -12776,7 +13045,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -12799,7 +13068,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -12822,7 +13091,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -12845,7 +13114,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -12868,7 +13137,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -12891,7 +13160,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -12914,7 +13183,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -12939,7 +13208,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -12964,7 +13233,7 @@
    "region": "europe",
    "country": "Spain",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -12989,7 +13258,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13012,7 +13281,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13035,7 +13304,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13062,30 +13331,7 @@
    "region": "europe",
    "country": "France",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
-   "v": 4
-  },
-  {
-   "id": "a187a11aa23d",
-   "company": "Databricks",
-   "group": "big",
-   "title": "Systems PhD - Software Engineer",
-   "location": "Bellevue, Washington; Seattle, Washington",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002",
-   "posted": "2026-09-21",
-   "kind": "phd",
-   "tags": [
-    "research"
-   ],
-   "via": "greenhouse",
-   "elig": "graduates",
-   "elig_why": "phd position",
-   "dtags": [],
-   "desc_len": 4295,
-   "region": "other",
-   "country": "",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13108,7 +13354,30 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
+   "v": 4
+  },
+  {
+   "id": "a187a11aa23d",
+   "company": "Databricks",
+   "group": "big",
+   "title": "Systems PhD - Software Engineer",
+   "location": "Bellevue, Washington; Seattle, Washington",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002",
+   "posted": "2026-09-21",
+   "kind": "phd",
+   "tags": [
+    "research"
+   ],
+   "via": "greenhouse",
+   "elig": "graduates",
+   "elig_why": "phd position",
+   "dtags": [],
+   "desc_len": 4295,
+   "region": "other",
+   "country": "",
+   "first_seen": "2026-10-09",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13131,7 +13400,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13154,7 +13423,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13177,7 +13446,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13200,7 +13469,7 @@
    "region": "europe",
    "country": "Netherlands",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13223,7 +13492,7 @@
    "region": "europe",
    "country": "Nordics",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13246,7 +13515,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13269,7 +13538,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13292,7 +13561,7 @@
    "region": "europe",
    "country": "Central/Eastern Europe",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13315,7 +13584,7 @@
    "region": "europe",
    "country": "Netherlands",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13338,7 +13607,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13361,7 +13630,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -13384,7 +13653,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14055,7 +14324,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14080,7 +14349,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14103,7 +14372,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14126,7 +14395,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14149,7 +14418,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14172,7 +14441,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14195,7 +14464,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14218,7 +14487,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14241,7 +14510,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14264,7 +14533,7 @@
    "region": "europe",
    "country": "United Kingdom",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14287,7 +14556,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14310,7 +14579,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14333,7 +14602,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14356,7 +14625,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14381,7 +14650,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14406,7 +14675,7 @@
    "region": "remote",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14429,7 +14698,7 @@
    "region": "europe",
    "country": "Netherlands",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14452,7 +14721,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14475,7 +14744,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14499,7 +14768,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14522,7 +14791,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14547,7 +14816,7 @@
    "region": "europe",
    "country": "Germany",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14570,7 +14839,7 @@
    "region": "europe",
    "country": "Switzerland",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14593,7 +14862,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14616,7 +14885,7 @@
    "region": "europe",
    "country": "Portugal",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14639,7 +14908,7 @@
    "region": "europe",
    "country": "Portugal",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14662,7 +14931,7 @@
    "region": "europe",
    "country": "Portugal",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14685,7 +14954,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14708,7 +14977,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14731,7 +15000,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14754,7 +15023,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14778,7 +15047,7 @@
    "region": "europe",
    "country": "Ireland",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14802,7 +15071,7 @@
    "region": "other",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   },
   {
@@ -14825,7 +15094,7 @@
    "region": "",
    "country": "",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "v": 4
   }
  ]
