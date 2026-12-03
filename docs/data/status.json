@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T01:35:03+00:00",
+ "generated_at": "2026-12-03T06:33:10+00:00",
  "sources": [
   {
    "company": "Airbus",
@@ -10,7 +10,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: Airbus: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
-   "seconds": 0.7
+   "seconds": 1.0
   },
   {
    "company": "Broadcom / VMware",
@@ -21,7 +21,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: External_Career: HTTPError: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jo",
-   "seconds": 0.3
+   "seconds": 1.0
   },
   {
    "company": "Ciena",
@@ -31,8 +31,8 @@
    "raw": 0,
    "kept": 0,
    "note": "",
-   "error": "SourceError: Careers: HTTPError: 429 Client Error: Too Many Requests for url: https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/Careers/jobs; External: HTTPError: 429 Client Error: Too Many Requests for url: https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/External/jobs",
-   "seconds": 0.2
+   "error": "SourceError: Careers: HTTPError: 429 Client Error: Too Many Requests for url: https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/Careers/jobs; External: SourceError: 404",
+   "seconds": 0.4
   },
   {
    "company": "Cisco",
@@ -43,7 +43,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: Cisco_Careers: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs",
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "company": "Equinix",
@@ -54,7 +54,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: External: HTTPError: 429 Client Error: Too Many Requests for url: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/External/jobs",
-   "seconds": 0.1
+   "seconds": 1.0
   },
   {
    "company": "HPE (incl. Juniper)",
@@ -65,7 +65,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: Jobsathpe: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs; ACJobSite: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/ACJobSite/jobs",
-   "seconds": 0.2
+   "seconds": 7.7
   },
   {
    "company": "Intel",
@@ -76,7 +76,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: External: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-   "seconds": 0.1
+   "seconds": 3.4
   },
   {
    "company": "NVIDIA",
@@ -87,7 +87,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: NVIDIAExternalCareerSite: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSi",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "company": "Red Hat",
@@ -98,7 +98,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: Jobs: HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/Jobs/jobs; jobs: HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "company": "SUSE",
@@ -109,7 +109,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: Jobsatsuse: HTTPError: 429 Client Error: Too Many Requests for url: https://suse.wd3.myworkdayjobs.com/wday/cxs/suse/Jobsatsuse/jobs; SUSE: HTTPError: 429 Client Error: Too Many Requests for url: https://suse.wd3.myworkdayjobs.com/wday/cxs/suse/SUSE/jobs; External: HTTPError: 429 Client Error: Too M",
-   "seconds": 1.5
+   "seconds": 1.9
   },
   {
    "company": "Thales",
@@ -120,26 +120,26 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: Careers: HTTPError: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/jobs",
-   "seconds": 0.7
+   "seconds": 1.0
   },
   {
    "company": "Adyen",
    "group": "big",
    "type": "greenhouse",
    "ok": true,
-   "raw": 240,
+   "raw": 246,
    "kept": 0,
    "note": "slug=adyen",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "company": "Amazon / AWS",
    "group": "big",
    "type": "amazon",
    "ok": true,
-   "raw": 237,
-   "kept": 38,
+   "raw": 240,
+   "kept": 39,
    "note": "",
    "error": "",
    "seconds": 4.2
@@ -149,11 +149,11 @@
    "group": "big",
    "type": "smartrecruiters",
    "ok": true,
-   "raw": 1675,
-   "kept": 35,
+   "raw": 1665,
+   "kept": 33,
    "note": "company=BoschGroup",
    "error": "",
-   "seconds": 9.1
+   "seconds": 11.4
   },
   {
    "company": "CERN (IT / computing)",
@@ -161,10 +161,10 @@
    "type": "smartrecruiters",
    "ok": true,
    "raw": 51,
-   "kept": 24,
+   "kept": 23,
    "note": "company=CERN",
    "error": "",
-   "seconds": 1.2
+   "seconds": 1.6
   },
   {
    "company": "CTTC",
@@ -175,7 +175,7 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 1.5
+   "seconds": 1.6
   },
   {
    "company": "CWI Amsterdam",
@@ -186,7 +186,7 @@
    "kept": 1,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.9
+   "seconds": 1.0
   },
   {
    "company": "Canonical",
@@ -204,18 +204,18 @@
    "group": "cloud",
    "type": "ats_any",
    "ok": true,
-   "raw": 101,
+   "raw": 105,
    "kept": 1,
    "note": "greenhouse slug=chainguard",
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "company": "Cloudflare",
    "group": "cloud",
    "type": "greenhouse",
    "ok": true,
-   "raw": 542,
+   "raw": 551,
    "kept": 7,
    "note": "slug=cloudflare",
    "error": "",
@@ -230,25 +230,25 @@
    "kept": 0,
    "note": "slug=confluent",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "company": "Databricks",
    "group": "big",
    "type": "greenhouse",
    "ok": true,
-   "raw": 886,
+   "raw": 879,
    "kept": 18,
    "note": "slug=databricks",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "company": "Datadog",
    "group": "cloud",
    "type": "greenhouse",
    "ok": true,
-   "raw": 388,
+   "raw": 387,
    "kept": 7,
    "note": "slug=datadog",
    "error": "",
@@ -259,11 +259,11 @@
    "group": "cloud",
    "type": "ats_any",
    "ok": true,
-   "raw": 42,
+   "raw": 43,
    "kept": 0,
    "note": "ashby slug=docker",
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "company": "EURAXESS",
@@ -274,7 +274,7 @@
    "kept": 0,
    "note": "pages_ok=10/13",
    "error": "",
-   "seconds": 2.2
+   "seconds": 2.6
   },
   {
    "company": "EURECOM",
@@ -285,14 +285,14 @@
    "kept": 8,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 1.3
+   "seconds": 1.2
   },
   {
    "company": "Elastic",
    "group": "cloud",
    "type": "greenhouse",
    "ok": true,
-   "raw": 364,
+   "raw": 366,
    "kept": 0,
    "note": "slug=elastic",
    "error": "",
@@ -303,7 +303,7 @@
    "group": "cloud",
    "type": "greenhouse",
    "ok": true,
-   "raw": 52,
+   "raw": 49,
    "kept": 0,
    "note": "slug=fastly",
    "error": "",
@@ -314,11 +314,11 @@
    "group": "research",
    "type": "link_scan",
    "ok": true,
-   "raw": 95,
-   "kept": 4,
+   "raw": 97,
+   "kept": 5,
    "note": "pages_ok=7/7",
    "error": "",
-   "seconds": 3.2
+   "seconds": 7.2
   },
   {
    "company": "GitLab",
@@ -336,22 +336,22 @@
    "group": "big",
    "type": "google",
    "ok": true,
-   "raw": 490,
-   "kept": 10,
+   "raw": 489,
+   "kept": 9,
    "note": "",
    "error": "",
-   "seconds": 13.8
+   "seconds": 12.8
   },
   {
    "company": "Grafana Labs",
    "group": "cloud",
    "type": "greenhouse",
    "ok": true,
-   "raw": 131,
+   "raw": 144,
    "kept": 0,
    "note": "slug=grafanalabs",
    "error": "",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "company": "Hugging Face",
@@ -369,11 +369,11 @@
    "group": "big",
    "type": "ibm",
    "ok": true,
-   "raw": 117,
-   "kept": 43,
+   "raw": 114,
+   "kept": 42,
    "note": "",
    "error": "",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "company": "IBM Research",
@@ -384,7 +384,7 @@
    "kept": 18,
    "note": "pages_ok=2/2",
    "error": "",
-   "seconds": 1.3
+   "seconds": 2.3
   },
   {
    "company": "IMDEA Networks",
@@ -395,36 +395,36 @@
    "kept": 3,
    "note": "pages_ok=2/2",
    "error": "",
-   "seconds": 2.3
+   "seconds": 3.0
   },
   {
    "company": "Inria",
    "group": "research",
    "type": "link_scan",
    "ok": true,
-   "raw": 112,
+   "raw": 117,
    "kept": 10,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 2.6
+   "seconds": 2.7
   },
   {
    "company": "Kong",
    "group": "cloud",
    "type": "ats_any",
    "ok": true,
-   "raw": 118,
+   "raw": 115,
    "kept": 0,
    "note": "ashby slug=kong",
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "company": "MongoDB",
    "group": "big",
    "type": "greenhouse",
    "ok": true,
-   "raw": 423,
+   "raw": 426,
    "kept": 6,
    "note": "slug=mongodb",
    "error": "",
@@ -435,11 +435,11 @@
    "group": "telco",
    "type": "oracle_hcm",
    "ok": true,
-   "raw": 264,
-   "kept": 31,
+   "raw": 268,
+   "kept": 35,
    "note": "",
    "error": "",
-   "seconds": 6.0
+   "seconds": 6.6
   },
   {
    "company": "OVHcloud",
@@ -450,14 +450,14 @@
    "kept": 0,
    "note": "page_scan pages_ok=1/1",
    "error": "",
-   "seconds": 0.9
+   "seconds": 1.3
   },
   {
    "company": "Pure Storage",
    "group": "cloud",
    "type": "greenhouse",
    "ok": true,
-   "raw": 420,
+   "raw": 422,
    "kept": 3,
    "note": "slug=purestorage",
    "error": "",
@@ -469,10 +469,10 @@
    "type": "ats_any",
    "ok": true,
    "raw": 37,
-   "kept": 5,
+   "kept": 4,
    "note": "lever slug=scaleway",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.7
   },
   {
    "company": "Snowflake",
@@ -483,25 +483,25 @@
    "kept": 10,
    "note": "",
    "error": "",
-   "seconds": 15.3
+   "seconds": 14.9
   },
   {
    "company": "Spotify",
    "group": "big",
    "type": "lever",
    "ok": true,
-   "raw": 104,
+   "raw": 103,
    "kept": 0,
    "note": "slug=spotify",
    "error": "",
-   "seconds": 1.0
+   "seconds": 0.6
   },
   {
    "company": "Supabase",
    "group": "cloud",
    "type": "ats_any",
    "ok": true,
-   "raw": 83,
+   "raw": 82,
    "kept": 0,
    "note": "ashby slug=supabase",
    "error": "",
@@ -523,7 +523,7 @@
    "group": "green",
    "type": "ats_any",
    "ok": true,
-   "raw": 7,
+   "raw": 6,
    "kept": 0,
    "note": "ashby slug=sylvera",
    "error": "",
@@ -534,7 +534,7 @@
    "group": "cloud",
    "type": "greenhouse",
    "ok": true,
-   "raw": 85,
+   "raw": 84,
    "kept": 0,
    "note": "slug=tailscale",
    "error": "",
@@ -567,11 +567,11 @@
    "group": "portal",
    "type": "link_scan",
    "ok": true,
-   "raw": 68,
+   "raw": 69,
    "kept": 12,
    "note": "pages_ok=5/5",
    "error": "",
-   "seconds": 7.2
+   "seconds": 8.0
   }
  ]
 }
